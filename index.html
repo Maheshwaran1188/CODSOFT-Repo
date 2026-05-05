@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Art Culinaire | Premium Dining Menu</title>
+    <meta name="description" content="Experience the finest culinary art with our premium restaurant menu. From gourmet starters to decadent desserts.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container navbar-content">
+            <div class="logo">
+                <img src="logo.png" alt="L'Art Culinaire" id="logo-img">
+                <span>L'Art Culinaire</span>
+            </div>
+            
+            <nav class="nav-links">
+                <a href="#menu" class="active">Menu</a>
+                <a href="#specials">Specials</a>
+                <a href="#about">About</a>
+            </nav>
+
+            <div class="nav-actions">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search dish..." id="search-input">
+                </div>
+                <button class="cart-btn" id="cart-toggle">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="badge">Chef's Recommendation</span>
+            <h1>The Art of <br><span class="accent">Fine Dining</span></h1>
+            <p>Indulge in a symphony of flavors crafted with passion and the finest seasonal ingredients.</p>
+            <div class="hero-btns">
+                <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                <a href="#specials" class="btn btn-outline">View Specials</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Bar -->
+    <section class="categories-section" id="menu">
+        <div class="container">
+            <div class="category-list" id="category-list">
+                <button class="cat-item active" data-category="all">All</button>
+                <button class="cat-item" data-category="starters">Starters</button>
+                <button class="cat-item" data-category="mains">Main Course</button>
+                <button class="cat-item" data-category="desserts">Desserts</button>
+                <button class="cat-item" data-category="drinks">Drinks</button>
+                <button class="cat-item" data-category="specials">Specials</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Grid -->
+    <main class="menu-container container">
+        <div class="menu-grid" id="menu-grid">
+            <!-- Items will be injected by JS -->
+        </div>
+    </main>
+
+    <!-- Cart Drawer -->
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h3>Your Selection</h3>
+            <button class="close-cart" id="close-cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items injected here -->
+            <div class="empty-cart-msg">Your bag is empty</div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="total-price">$0.00</span>
+            </div>
+            <button class="btn btn-primary checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h2>L'Art Culinaire</h2>
+                <p>Fine dining reimagined.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact Us</a>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 L'Art Culinaire. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
